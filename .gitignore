@@ -1,0 +1,23 @@
+# Airflow
+logs/
+*.log
+airflow.db
+standalone_admin_password.txt
+simple_auth_manager_passwords.json.generated
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Storage
+.cache/
+.openmeteo_cache
+minio_data/
+
+# OS
+.DS_Store
